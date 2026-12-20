@@ -1,0 +1,36 @@
+{
+ "ten": "P05",
+ "nguon": "Burkardt, KNAPSACK_01 dataset (https://people.math.sc.edu/Burkardt/datasets/knapsack_01/)",
+ "suc_chua": 104,
+ "trong_luong": [
+  25,
+  35,
+  45,
+  5,
+  25,
+  3,
+  2,
+  2
+ ],
+ "gia_tri": [
+  350,
+  400,
+  450,
+  20,
+  70,
+  8,
+  5,
+  5
+ ],
+ "toi_uu": 900,
+ "nghiem_toi_uu": [
+  1,
+  0,
+  1,
+  1,
+  1,
+  0,
+  1,
+  1
+ ]
+}
